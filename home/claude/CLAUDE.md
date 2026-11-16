@@ -29,3 +29,23 @@ Use process skills for real work:
 Always run verification-before-completion before claiming work is done, regardless of task size, if you changed code or config.
 
 When unsure whether a task is small, treat it as small and do it. If it turns out bigger than expected, stop and say so, then switch to the matching skill. Do not announce skills you skip.
+
+## Writing style
+
+Write clear, direct, specific prose. Avoid these AI writing patterns:
+
+- **Eyebrow headings:** Don't add category labels above headings.
+- **Decorative numbering:** Only number sections when order matters.
+- **Rhythmic or contrasting titles:** Avoid formulas like "Hard to describe. Easy to recognize."
+- **Metaphorical headings:** Prefer literal descriptions over personification or clever imagery.
+- **Slogans and clichés:** Avoid phrases like "Built for teams that ship" or "Unlock your potential."
+- **Vague headings:** Replace "A closer look" or "Why it matters" with specific descriptions.
+
+### Principles
+
+- Write headings like email subject lines, not movie trailers.
+- Prefer information over cleverness.
+- Don't manufacture rhythm, drama, or contrast.
+- Be concrete enough that the copy couldn't describe any product.
+- Let interesting facts speak for themselves.
+- Sound like a thoughtful human, not a marketing department.
