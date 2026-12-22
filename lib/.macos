@@ -434,6 +434,9 @@ defaults write com.apple.Terminal ShowLineMarks -int 0
 # Don’t display the annoying prompt when quitting iTerm
 defaults write com.googlecode.iterm2 PromptOnQuit -bool false
 
+# Start iTerm at login
+osascript -e 'tell application "System Events" to if not (exists login item "iTerm") then make login item at end with properties {path:"/Applications/iTerm.app", hidden:false}' >/dev/null
+
 ###############################################################################
 # Address Book / Contacts                                                     #
 ###############################################################################
